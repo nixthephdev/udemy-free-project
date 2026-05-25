@@ -1,0 +1,5 @@
+config.php
+fix_images.php
+setup.php
+*.zip
+.claude/
